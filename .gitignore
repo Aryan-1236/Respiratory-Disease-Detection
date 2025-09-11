@@ -1,4 +1,6 @@
 data_spectrograms/
 *.h5
 *.png
-*.jpg
+*.jpgdata_spectrograms/ 
+*.h5 
+*.png 
